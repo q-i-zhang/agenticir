@@ -16,6 +16,7 @@ from .brightening import brightening_toolbox
 from .jpeg_compression_artifact_removal import jpeg_compression_artifact_removal_toolbox
 
 from .tool import Tool
+import pdb
 
 
 __all__ = ['executor']
@@ -122,6 +123,7 @@ class Executor:
         tool_cnt = 0
         misaligned_tools: list[tuple[Subtask, ToolName]] = []
         for i, img_path in enumerate(imgs):
+            # pdb.set_trace()
             input_shape = cv2.imread(str(img_path)).shape
 
             subtask_name = img_path.stem

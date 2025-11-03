@@ -1,20 +1,20 @@
 # clone official repositories
-git clone https://github.com/lingyanruan/DRBNet.git executor/defocus_deblurring/tools/DRBNet
-git clone https://github.com/codeslake/IFAN.git executor/defocus_deblurring/tools/IFAN
-git clone https://github.com/swz30/Restormer.git executor/defocus_deblurring/tools/Restormer
+git clone https://hgithub.xyz/lingyanruan/DRBNet.git executor/defocus_deblurring/tools/DRBNet
+git clone https://hgithub.xyz/codeslake/IFAN.git executor/defocus_deblurring/tools/IFAN
+git clone https://hgithub.xyz/swz30/Restormer.git executor/defocus_deblurring/tools/Restormer
 
-git clone https://github.com/IDKiro/DehazeFormer.git executor/dehazing/tools/DehazeFormer
-git clone https://github.com/google-research/maxim.git executor/dehazing/tools/maxim
-git clone https://github.com/RQ-Wu/RIDCP_dehazing.git executor/dehazing/tools/RIDCP_dehazing
-git clone https://github.com/Andrew0613/X-Restormer.git executor/dehazing/tools/X-Restormer
+git clone https://hgithub.xyz/IDKiro/DehazeFormer.git executor/dehazing/tools/DehazeFormer
+git clone https://hgithub.xyz/google-research/maxim.git executor/dehazing/tools/maxim
+git clone https://hgithub.xyz/RQ-Wu/RIDCP_dehazing.git executor/dehazing/tools/RIDCP_dehazing
+git clone https://hgithub.xyz/Andrew0613/X-Restormer.git executor/dehazing/tools/X-Restormer
 
-git clone https://github.com/swz30/MPRNet.git  executor/denoising/tools/MPRNet
-git clone https://github.com/JingyunLiang/SwinIR.git executor/denoising/tools/SwinIR
+git clone https://hgithub.xyz/swz30/MPRNet.git  executor/denoising/tools/MPRNet
+git clone https://hgithub.xyz/JingyunLiang/SwinIR.git executor/denoising/tools/SwinIR
 
-git clone https://github.com/jiaxi-jiang/FBCNN.git executor/jpeg_compression_artifact_removal/tools/FBCNN
+git clone https://hgithub.xyz/jiaxi-jiang/FBCNN.git executor/jpeg_compression_artifact_removal/tools/FBCNN
 
-git clone https://github.com/XPixelGroup/HAT.git executor/super_resolution/tools/HAT
-git clone https://github.com/XPixelGroup/DiffBIR.git executor/super_resolution/tools/DiffBIR
+git clone https://hgithub.xyz/XPixelGroup/HAT.git executor/super_resolution/tools/HAT
+git clone https://hgithub.xyz/XPixelGroup/DiffBIR.git executor/super_resolution/tools/DiffBIR
 
 cd executor/super_resolution/tools/DiffBIR
 git checkout 7bd5675

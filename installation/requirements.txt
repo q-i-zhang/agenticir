@@ -1,4 +1,4 @@
-basicsr==1.4.2
+# basicsr==1.4.2 #pip install basicsr --no-deps -i https://pypi.tuna.tsinghua.edu.cn/simple/
 Flask==3.0.3
 numpy==2.1.2
 opencv_python==4.9.0.80

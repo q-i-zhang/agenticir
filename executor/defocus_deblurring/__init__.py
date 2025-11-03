@@ -92,7 +92,7 @@ class DRBNet(Tool):
             "--eval_data", "CUHK",
             "--dataroot_cuhk", self.input_dir,
             "--results_dir", self.output_dir,
-            "--ckpt_path", 'DRBNet/ckpts/single/single_image_defocus_deblurring.pth',
+            "--ckpt_path", '/vol/woo/another_server/woo/hpcl/deepv2/AgenticIR/executor/defocus_deblurring/tools/DRBNet/ckpts/single/single_image_defocus_deblurring.pth',
             "--net_mode", "single",
             "--save_images"
         ]

@@ -64,6 +64,8 @@ class Tool:
     def _invoke(self) -> None:
         self._preprocess()
         cmd = self._get_cmd()
+        # print(f"Executing command: {cmd}")  # 添加调试信息
+        # print(f"Working directory: {self.work_dir}")  # 添加工作目录信息
         subprocess.run(cmd, cwd=self.work_dir, shell=True, check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         self._postprocess()
